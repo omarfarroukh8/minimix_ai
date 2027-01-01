@@ -1,0 +1,6 @@
+{
+  "name": "MiniMix AI",
+  "description": "Phase 1 architecture blueprint for MiniMix AI, a bilingual Arabic and English agentic trading and portfolio assistant separating a Python AI service from a Java 21 Spring Boot backend.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
